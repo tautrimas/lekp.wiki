@@ -1,12 +1,12 @@
 ## Tvarkyklės
 
-[LEKP.zip](FileLekp) (16 KB, „Windows" 95/98/Me/2000/XP/2003)\
+[LEKP.zip](FileLekp) (16 KB, „Windows" 95/98/Me/2000/XP/2003)
 [LEKP_vista.zip](FileLekpVista) (255 KB, „Windows Vista" - „Windows" 11)
 
-[LEKPa_1.1.zip](FileLekpa) (16 KB, „Windows" 95/98/Me/2000/XP/2003)\
+[LEKPa_1.1.zip](FileLekpa) (16 KB, „Windows" 95/98/Me/2000/XP/2003)
 [LEKPa_vista_1.1.zip](FileLekpaVista) (256 KB, „Windows Vista" - „Windows" 11)
 
-[Baltic+.zip](FileBaltic) (16 KB, „Windows" 95/98/Me/2000/XP/2003)\
+[Baltic+.zip](FileBaltic) (16 KB, „Windows" 95/98/Me/2000/XP/2003)
 [Baltic+\_vista.zip](FileBalticVista) (256 KB, „Windows Vista" - „Windows" 11)
 
 LEKP, LEKPa, Baltic+ išdėstymų instaliaciniai failai skirti **„Windows" 98 -- 11** operacinėms sistemoms.
@@ -33,7 +33,7 @@ Išdiegimas vykdomas per *Valdymo skydas\>Pridėti arba šalinti programas* arba
 
 ## Microsoft Word
 
-[Attach:Normal.dot](uploads/Main/Normal.dot) (31KB)\
+[Attach:Normal.dot](uploads/Main/Normal.dot) (31KB)
 [Attach:Normal.dotm](uploads/Main/Normal.dotm) (25KB)
 
 Jei norite naudotis LEKP bei LEKPa išdėstymų trečiuoju lygmeniu **MS Word 2003/2007** teksto redaktoriuose, reikia pakeisti vieną failą. Jis panaikins visas su LEKP susikertančias Alt + Ctrl (trečiojo [lygmens](Lygmenys)) nuorodas programoje.

@@ -1,8 +1,7 @@
 [QWERTY](QWERTY), [ĄŽERTY](ĄŽERTY) ir LEKP klaviatūrų išdėstymų palyginimui naudota šiek tiek pakeista „[Keyboard Compare](downloads/keyboardcompare.zip)" programėlė. [Teksto pavyzdžio](downloads/tekstas2.rar) apimtis buvo 1,44 MB. Iš išdėstymų pašalinti visi simboliai išskyrus tašką bei kablelį dėl to, kad programa negali imituoti trečiojo lygmens, tekste tokių simbolių labai mažai, o QWERTY neturi brūkšnio (en dash) ir lietuviškųjų kabučių. Rezultatus galime matyti ekrano nuotraukoje:
 
-[[![Keyboard compare ekrano nuotrauka](images/palyg.gif "Keyboard compare ekrano nuotrauka")](https://lekp.info/images/palyg.gif)\
+[[![Keyboard compare ekrano nuotrauka](images/palyg.gif "Keyboard compare ekrano nuotrauka")](https://lekp.info/images/palyg.gif)
 Didesnis paveikslėlis matomas paspaudus ant jo.]
-\
 
 ## Kodėl LEKP geriau?
 
