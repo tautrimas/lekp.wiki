@@ -1,11 +1,9 @@
-:: frame
 **LEKP_mac-1.0.2.zip** (11 KB)
 
 LEKP išdėstymų failai Mac OS X operacinėms sistemoms.
-([Versijų istorija](MacOSXVersijos))
+([Versijų istorija](Mac-OS-X-Versijos))
 
 [**[Atsisiųsti](uploads/Main/LEKP_mac-1.0.2.zip)**]
-::
 ## Tvarkyklių diegimas
 
 - Išarchyvuokite .zip failą

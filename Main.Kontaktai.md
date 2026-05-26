@@ -1,4 +1,4 @@
-![Klaviatūros nuotrauka](images/avatar.jpg "Klaviatūros nuotrauka")
+![Klaviatūros nuotrauka](https://lekp.info/images/avatar.jpg "Klaviatūros nuotrauka")
 [**El. pašto adresas:**]
 
-![elpastas](images/elpastas.png "elpastas")
+![elpastas](https://lekp.info/images/elpastas.png "elpastas")
