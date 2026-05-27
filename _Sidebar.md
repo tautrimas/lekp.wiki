@@ -1,4 +1,4 @@
-* [Pagrindinis](Main.HomePage)
+* [Pagrindinis](Home)
 * [Naujienos](News.News)
 * [Facebook LEKP grupė](https://www.facebook.com/groups/981472761868680/)
 * [Gitter](https://gitter.im/lekp-community/community)
@@ -27,9 +27,9 @@
 Viki
 
 * [Čia yra viki!](Main.ČiaViki)
-* [Visi naujausi pakeitimai](Site.AllRecentChanges)
+* [Visi naujausi pakeitimai](https://github.com/tautrimas/lekp/wiki/_history)
 * [Smėlio dėžė](Main.WikiSandbox)
-* [Nuorodų skaičius](Main.ČiaViki?action=refcount)
+* [Nuorodų skaičius](Main.ČiaViki)
 
 ---
 
