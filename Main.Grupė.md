@@ -1,4 +1,4 @@
-**Grupė** yra šios [viki](Viki[?](Viki sudaromasis vienetas. Grupės yra kaip katalogai, kurie talpina savo puslapius pagal rūšį. [Grupių dokumentacija](PmWiki/WikiGroup).
+**Grupė** yra šios [viki](Viki)[?](Viki) sudaromasis vienetas. Grupės yra kaip katalogai, kurie talpina savo puslapius pagal rūšį. [Grupių dokumentacija](PmWiki/WikiGroup).
 
 Pagrindinė svetainė, išdėstymų aprašymai ir kt. randasi **Main** grupėje. Kadangi ji yra pagrindinė, žodis **Main nerodomas adreso juostoje** -- tiesiog iškerpamas. Pavyzdžiui, šitas puslapis yra Main grupėje.
 

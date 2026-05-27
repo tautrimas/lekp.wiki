@@ -1,0 +1,1 @@
+Iki 2009-11-20 buvo naudojama statinė svetainė Joomla pagrindu. Dabar ji pasiekiama [http://lekp.info/old_site](http://lekp.info/old_site)

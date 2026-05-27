@@ -33,8 +33,8 @@ Išdiegimas vykdomas per *Valdymo skydas\>Pridėti arba šalinti programas* arba
 
 ## Microsoft Word
 
-[Attach:Normal.dot](uploads/Main/Normal.dot) (31KB)
-[Attach:Normal.dotm](uploads/Main/Normal.dotm) (25KB)
+[Normal.dot](uploads/Main/Normal.dot) (31KB)
+[Normal.dotm](uploads/Main/Normal.dotm) (25KB)
 
 Jei norite naudotis LEKP bei LEKPa išdėstymų trečiuoju lygmeniu **MS Word 2003/2007** teksto redaktoriuose, reikia pakeisti vieną failą. Jis panaikins visas su LEKP susikertančias Alt + Ctrl (trečiojo [lygmens](Lygmenys)) nuorodas programoje.
 
@@ -50,7 +50,7 @@ arba
 
 ## AutoHotKey
 
-[Attach:LEKPa_scenarijus_1.0_BETA.zip](uploads/Main/LEKPa_scenarijus_1.0_BETA.zip)
+[LEKPa_scenarijus_1.0_BETA.zip](uploads/Main/LEKPa_scenarijus_1.0_BETA.zip)
 
 Tai „AutoHotKey" programa sukompiliuotas scenarijus, kuris leis Jums naudotis LEKP ir LEKPa išdėstymais be jokio įdiegimo proceso tais atvejais, kai vartotojas (Jūs) neturi administratoriaus teisių kompiuteryje. Tiesiog paleiskite programą.
 

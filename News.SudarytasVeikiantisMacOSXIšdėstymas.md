@@ -1,0 +1,1 @@
+Praėjus jau keliems metams po projekto pradžios, pagaliau turime [Mac](MacOSX) išdėstymus! Jei ne Laimonas Vaičius, kuris išdrįso imtis iniciatyvos, nieko ir nebūtų įvykę. Nors dar trūksta pritaikytos mokymosi programos, bet, kaip sakoma, gera pradžia -- pusė darbo.

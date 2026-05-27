@@ -1,21 +1,21 @@
-*(peradresuota iš [Main.Baltic](Baltic)*
+*(peradresuota iš [Main.Baltic](Baltic))*
 
 Dėmesio: išdėstymų paveikslėlius .svg ir .pdf formatu galima atsisiųsti skiltyje [spausdinimui](Spausdinimui).
 „Lietuviškos ergonomiškos klaviatūros projektas" siūlo tris išdėstymus.
 
 ## LEKP
 
-![LEKP išdėstymas](https://lekp.info/images/lekp.png "LEKP išdėstymas")
+![LEKP išdėstymas](images/lekp.png "LEKP išdėstymas")
 Skirtas Europietiško standarto klaviatūroms.
 
 ## LEKPa
 
-![LEKPa išdėstymas](https://lekp.info/images/lekpa.png "LEKPa išdėstymas")
+![LEKPa išdėstymas](images/lekpa.png "LEKPa išdėstymas")
 Skirtas klaviatūroms be papildomo klavišo esančio tarp Shift ir Z mygtukų. Keli [skyrybos ženklai](SkaičiaiŽenklai) keičia savo vietas.
 
 ## Baltic+
 
-![Baltic+ išdėstymas](https://lekp.info/images/baltic+.jpg "Baltic+ išdėstymas")
+![Baltic+ išdėstymas](images/baltic+.jpg "Baltic+ išdėstymas")
 Išdėstymas mažai kuo skiriasi nuo įprastinio Lithuanian (Baltic) išdėstymo, bet:
 
 - vietoje [Caps Lock](CapsLock) turi Backspace klavišą,

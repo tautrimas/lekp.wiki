@@ -1,0 +1,3 @@
+Naudojuosi lekp (tiksliau lekpa) nuo 2009 ar dar anksčiau. Dabar neįsivaizduoju darbo prie kompiuterio be šio išdėstymo. Jo dėka išmokau aklą rašymą. Tik jo dėka pradėjau rašyti lietuviškom raidėm ir tuo labai didžiuojuosi (šis išdėstymas \"veža\" ne tik lietuviškam tekstui). Pirmi mėnesiai buvo sudėtingi, bet po to viskas ėjo tik geriau ir geriau. Rekomenduoju visiems kam kompiuteris tapo kasdieniniu įrankiu.
+
+Beje, su qwerty rašau taip pat, kaip rašiau prieš išmokdamas lekp (čia tiems, kas mano kad nieko negalės padaryti prie qwerty klaviatūros).
